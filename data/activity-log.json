@@ -758,5 +758,33 @@
     "details": {
       "badge": "Implement Cloud Collaboration and Productivity Workflows Earned Nov 24, 2026 EST"
     }
+  },
+  {
+    "date_observed": "2026-12-01",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Configure Service Accounts and IAM Roles for Google Cloud Earned Nov 30, 2026 EST"
+    }
+  },
+  {
+    "date_observed": "2026-12-01",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Organize and Govern Data with Knowledge Catalog Earned Nov 30, 2026 EST"
+    }
+  },
+  {
+    "date_observed": "2026-12-01",
+    "source": "leetcode",
+    "type": "new_accepted_submission_observed",
+    "details": {
+      "id": "2206478450",
+      "title": "Apply Discount Every n Orders",
+      "title_slug": "apply-discount-every-n-orders",
+      "timestamp": 1796045484,
+      "status": "Accepted"
+    }
   }
 ]
