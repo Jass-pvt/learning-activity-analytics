@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at_utc": "2026-12-01T08:24:49+00:00",
+  "collected_at_utc": "2026-12-02T06:02:32+00:00",
   "sources": {
     "google_skills": {
       "status": "ok",
@@ -91,7 +91,7 @@
         "profile_url": "https://leetcode.com/u/JaswanthRathore/",
         "username": "JaswanthRathore",
         "real_name": "JaswanthRathore",
-        "ranking": 1331572,
+        "ranking": 1322908,
         "accepted_problem_counts": {
           "all": 136,
           "easy": 47,
