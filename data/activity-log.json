@@ -786,5 +786,21 @@
       "timestamp": 1796045484,
       "status": "Accepted"
     }
+  },
+  {
+    "date_observed": "2026-12-09",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Create Your First Gemini Application Earned Oct 19, 2026 EDT"
+    }
+  },
+  {
+    "date_observed": "2026-12-09",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Machine Learning Operations (MLOps): Model Evaluation Earned Oct 26, 2026 EDT"
+    }
   }
 ]
