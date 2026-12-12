@@ -802,5 +802,25 @@
     "details": {
       "badge": "Machine Learning Operations (MLOps): Model Evaluation Earned Oct 26, 2026 EDT"
     }
+  },
+  {
+    "date_observed": "2026-12-12",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Arcade Adventure: App Deployment Earned Dec 11, 2026 EST"
+    }
+  },
+  {
+    "date_observed": "2026-12-12",
+    "source": "leetcode",
+    "type": "new_accepted_submission_observed",
+    "details": {
+      "id": "2214765843",
+      "title": "Subsequence After One Replacement",
+      "title_slug": "subsequence-after-one-replacement",
+      "timestamp": 1796996543,
+      "status": "Accepted"
+    }
   }
 ]
