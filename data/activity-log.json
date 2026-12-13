@@ -822,5 +822,13 @@
       "timestamp": 1796996543,
       "status": "Accepted"
     }
+  },
+  {
+    "date_observed": "2026-12-13",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Arcade Voyage: Serverless Functions and Smart APIs Earned Dec 12, 2026 EST"
+    }
   }
 ]
