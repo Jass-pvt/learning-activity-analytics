@@ -830,5 +830,29 @@
     "details": {
       "badge": "Arcade Voyage: Serverless Functions and Smart APIs Earned Dec 12, 2026 EST"
     }
+  },
+  {
+    "date_observed": "2026-12-14",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "'Tis the Season Earned Dec 14, 2026 EST"
+    }
+  },
+  {
+    "date_observed": "2026-12-14",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Arcade Base Camp December 2026 Earned Dec 14, 2026 EST"
+    }
+  },
+  {
+    "date_observed": "2026-12-14",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Arcade Simulator: Cloud Network Engineer Earned Dec 14, 2026 EST"
+    }
   }
 ]
