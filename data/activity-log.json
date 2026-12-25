@@ -854,5 +854,29 @@
     "details": {
       "badge": "Arcade Simulator: Cloud Network Engineer Earned Dec 14, 2026 EST"
     }
+  },
+  {
+    "date_observed": "2026-12-25",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Analyze Sentiment with Natural Language API Earned Dec 25, 2026 EST"
+    }
+  },
+  {
+    "date_observed": "2026-12-25",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "Develop with Apps Script and AppSheet Earned Dec 25, 2026 EST"
+    }
+  },
+  {
+    "date_observed": "2026-12-25",
+    "source": "google_skills",
+    "type": "new_badge_observed",
+    "details": {
+      "badge": "The Basics of Google Cloud Compute Earned Dec 25, 2026 EST"
+    }
   }
 ]
